@@ -1,0 +1,301 @@
+@media screen and (max-width: 1240px){
+    .container{
+        max-width: 100%;
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+}
+@media screen and (max-width: 1024px){
+   .menu{
+       gap: 20px;
+   }
+    .menu__link{
+        font-size: 14px;
+    }
+    .banner__title{
+        font-size: 55px;
+        line-height: 65px;
+    }
+    .banner__features--item{
+        font-size: 28px;
+    }
+    .banner__left{
+        max-width: 600px;
+    }
+    .banner__right{
+        max-width: calc(100% - 630px);
+    }
+    .feature-points__content{
+        gap: 30px;
+    }
+    .feature-points__right {
+        max-width: calc(100% - 530px);
+    }
+    .guarantees__right {
+         max-width: calc(100% - 530px);
+         width: 100%;
+     }
+
+}
+
+@media screen and (max-width: 900px){
+    .btn__menu{
+        display: flex;
+        padding: 10px 10px 10px 10px;
+        height: 48px;
+        color: #0173e7;
+        font-weight: 500;
+        font-size: 18px;
+        text-transform: uppercase;
+        border: 2px solid #0173e7;
+        border-radius: 8px;
+        position: relative;
+        justify-content: space-between;
+        gap: 15px;
+    }
+    .btn__menu span{
+        width: 20px;
+        height: 2px;
+        border-radius: 8px;
+        background: #0173e7;
+        display: flex;
+        position: relative;
+    }
+    .btn__menu span:before{
+        content: '';
+        width: 20px;
+        height: 2px;
+        border-radius: 8px;
+        background: #0173e7;
+        display: flex;
+        position: absolute;
+        top: -6px;
+    }
+    .btn__menu span:after{
+        content: '';
+        width: 20px;
+        height: 2px;
+        border-radius: 8px;
+        background: #0173e7;
+        display: flex;
+        position: absolute;
+        bottom: -6px;
+    }
+    .menu{
+        display: none;
+
+    }
+    .menu.open{
+        position: fixed;
+        background: #fff;
+        display: flex;
+        align-items: flex-start;
+        padding: 30px 40px;
+        flex-direction: column;
+        height: fit-content;
+        width: 100%;
+        top: 90px;
+        left: 0;
+    }
+    .feature-points__left {
+        max-width: 400px;
+    }
+    .feature-points__right {
+        max-width: calc(100% - 430px);
+    }
+    .feature-points__item h3{
+        font-size: 26px;
+    }
+    .feature-points__item p{
+        font-size: 16px;
+    }
+    .about{
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+    .section__title{
+        font-size: 48px;
+    }
+    .feature-points {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+    .guarantees__left{
+        max-width: calc(100% - 430px);
+    }
+    .guarantees__right{
+        max-width: 400px;
+    }
+    .services{
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+    .services__content li{
+        width: calc(100%/2 - 16px);
+    }
+    .contact__content{
+        width: 400px;
+    }
+    .contact__content h4{
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+    .contact__content > p{
+        font-size: 16px;
+    }
+    .contact__phone{
+        font-size: 18px;
+    }
+    .branches{
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+    .banner__title{
+        font-size: 40px;
+    }
+    .banner__text{
+        font-size: 16px;
+    }
+    .banner__right{
+        position: absolute;
+        bottom: 0;
+        align-items: flex-end;
+        max-width: 300px;
+    }
+    .banner__features--item{
+        font-size: 18px;
+        padding-left: 40px;
+    }
+    .banner__title br{
+        display: none;
+    }
+    .banner__text{
+        max-width: 400px;
+    }
+    .banner__features--item:first-child{
+        background-size: 20px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+    .banner__features--item:nth-child(2){
+        background-size: 30px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+    .banner__features--item:nth-child(3){
+        background-size: 30px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+    .banner{
+        height: fit-content;
+        padding-bottom: 40px;
+    }
+}
+@media screen and (max-width: 768px){
+    .features__list{
+        flex-direction: column;
+        gap: 100px;
+    }
+    .feature-points__content{
+        flex-direction: column;
+    }
+    .feature-points__right{
+        max-width: 100%;
+    }
+    .guarantees__content{
+        flex-direction: column-reverse;
+        gap: 30px;
+    }
+    .guarantees__left{
+        max-width: 100%;
+    }
+    .banner__left{
+        padding-top: 50px;
+    }
+    .banner__text{
+        max-width: 100%;
+        margin-bottom: 300px;
+    }
+    .banner__right {
+        position: absolute;
+        align-items: flex-end;
+        max-width: 300px;
+        bottom: 230px;
+        left: 0;
+    }
+    .banner__title {
+        line-height: 55px;
+    }
+    .guarantees .btn__link{
+        margin: 0 auto;
+    }
+    .feature-points .btn__link{
+        margin: 0 auto;
+    }
+}
+@media screen and (max-width: 600px){
+    .nav__logo {
+        max-width: 100px;
+    }
+    .btn__menu{
+        font-size: 14px;
+    }
+    .btn__link{
+        font-size: 14px;
+    }
+    .branch__list a{
+        font-size: 16px;
+    }
+    .footer__menu{
+        flex-wrap: wrap;
+        gap: 20px;
+        max-width: 300px;
+        margin: 0 auto 30px;
+    }
+    .services p{
+        font-size: 16px;
+    }
+    .guarantees .btn__link{
+        margin: 0 auto;
+    }
+    .feature-points .btn__link{
+        margin: 0 auto;
+    }
+}
+@media  screen and (max-width: 480px){
+    .services__content{
+        flex-direction: column;
+    }
+    .services__content li{
+        width: 100%;
+    }
+    .section__title {
+        font-size: 40px;
+    }
+    .guarantees__list li{
+        font-size: 18px;
+    }
+    .container{
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .contact__content {
+        width:100%;
+        margin-bottom: 40px;
+    }
+    .contact{
+        height: auto;
+    }
+    .contact__map{
+        position: relative;
+        height: 300px;
+        top: unset;
+    }
+    .btn__menu{
+        border: none;
+        padding: 0;
+        text-indent: -9999px;
+        gap: 0;
+    }
+}
