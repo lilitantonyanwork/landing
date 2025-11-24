@@ -351,7 +351,7 @@ header{
     max-width: 500px;
 }
 .feature-points__right{
-    max-width: calc(100% - 600px);
+    max-width: 100%;
 
 }
 .feature-points__item{
@@ -373,7 +373,7 @@ header{
     padding-top: 120px;
 }
 .guarantees__left{
-    max-width: 500px;
+    max-width:100%;
     width: 100%;
 
 }
@@ -581,8 +581,11 @@ footer{
 }
 .guarantees .btn__link{
     width: fit-content;
+    margin: 30px auto 0;
+
 }
 .feature-points .btn__link{
     width: fit-content;
-    margin-left: 60px;
+    margin: 30px auto 0;
+
 }

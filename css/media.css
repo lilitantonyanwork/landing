@@ -28,9 +28,7 @@
     .feature-points__content{
         gap: 30px;
     }
-    .feature-points__right {
-        max-width: calc(100% - 530px);
-    }
+
     .guarantees__right {
          max-width: calc(100% - 530px);
          width: 100%;
@@ -100,9 +98,7 @@
     .feature-points__left {
         max-width: 400px;
     }
-    .feature-points__right {
-        max-width: calc(100% - 430px);
-    }
+
     .feature-points__item h3{
         font-size: 26px;
     }
@@ -120,9 +116,7 @@
         padding-top: 80px;
         padding-bottom: 80px;
     }
-    .guarantees__left{
-        max-width: calc(100% - 430px);
-    }
+
     .guarantees__right{
         max-width: 400px;
     }
